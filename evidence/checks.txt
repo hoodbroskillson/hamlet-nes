@@ -1,0 +1,16 @@
+29,440 spoken words in 2,050 synthesized parts, sequenced against all 20 scenes of Gutenberg 1524.
+RatNES NTSC capture from power-on, 24 performance sections with 23 verified overlaps. Each overlap matches for 32 frames of pixels, PCM, RAM, program counter, cycle, latch and DAC positions.
+581,421 frames total. All 576,557 stage frames match the planned image including held frames (67,363 captured keys).
+17,315,005,736 CPU cycles on the joined timeline. 464,371,963 samples of 48 kHz mono emulator sound.
+150,646,311 controller pairs consumed. Both bit orders checked. 204,406,642 direct DAC writes compared in the capture host.
+No physical hardware test. The parallel capture is not a continuous single-worker test.
+31584c19795779431b5933499a45b9cecb03e8c246b6ea7e245a2b6d65e8e784  source.txt
+db323789c4440909783cee9bf22c4bb7a48eca21f5feca271ffe5be692ea355a  Hamlet.pads
+0cd04bb91db281e8d1ce8b418c6ac38e858d908e7082a81332bc7acdd9c2b5db  Hamlet.r08
+39ccf6d96d81dbc050c28e5bcb530205ef57e29e4f64283882ef2327b22fba18  dac.bin
+8239c69ed16e1a16b326c59be03008fb5de3659ac306dcd237cd838e7698a18b  show.json
+a959326fae3bec84dcd45b213f2f79cafe07518aef8603c48aeee0140c61f1f6  expected.video
+Both MP4s passed duration and geometry checks. 33 chapters, 3,285 timed subtitle cues, 24 decoded full video picture checks passed.
+2157207b0733255a10516af37449312fbaf00813cc018cdee67e44c153b8e6ec  Hamlet-Full.mp4
+96aecd90eccf1f57f5eb20615cbfd1f022521004fe0c7abf3f6a563db8bdd1ae  Hamlet-Short.mp4
+Checked seven decoded dialogue clips spanning all five acts against emulator PCM. Minimum waveform correlation 0.9995.
